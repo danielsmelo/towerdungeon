@@ -1,6 +1,6 @@
 # TowerDungeon — Cliente
 
-**Versão atual:** v2026.12.25
+**Versão atual:** v2026.12.30
 
 ## Download
 
